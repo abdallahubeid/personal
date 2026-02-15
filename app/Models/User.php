@@ -6,6 +6,7 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
+use Psy\TabCompletion\Matcher\FunctionsMatcher;
 
 class User extends Authenticatable
 {
@@ -45,4 +46,29 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+
+    // public function projects()
+    // {
+    //     return $this->hasMany(Project::class);
+    // }
+
+    // public function skills()
+    // {
+    //     return $this->hasMany(Skill::class);
+    // }
+
+    // public function experiences()
+    // {
+    //     return $this->hasMany(Experience::class);
+    // }
+
+    // public function education()
+    // {
+    //     return $this->hasMany(Education::class);
+    // }
+
+    // public function languages()
+    // {
+    //     return $this->hasMany(Language::class);
+    // }
 }
